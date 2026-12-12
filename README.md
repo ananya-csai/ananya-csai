@@ -125,7 +125,7 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 ### GitHub at a glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&hide=issues,contribs&include_all_commits=true&count_private=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&card_width=360" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&count_private=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&card_width=360" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&theme=github_dark&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&langs_count=6&card_width=320" height="165" />
 </div>
 
