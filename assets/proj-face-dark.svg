@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="260" viewBox="0 0 440 260" role="img" aria-label="Face Restoration for CCTV Detection">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7"/></linearGradient></defs>
+<style>
+ .t{font:700 19px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#e6edf3} .s{font:400 13px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#8b949e}
+ .b{font:400 14.5px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#e6edf3;opacity:.88}
+ .m{font:700 22px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:url(#g)} .ml{font:400 12.5px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#8b949e}
+ .chip{font:600 12px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;fill:#9ecbff} .st{font:700 11px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#f0883e;letter-spacing:.6px}
+ .card{animation:in .8s ease-out both} @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ .live{animation:pulse 1.8s ease-in-out infinite} @keyframes pulse{50%{opacity:.25}}
+</style>
+<clipPath id="c"><rect x="1" y="1" width="438" height="258" rx="14"/></clipPath>
+<g class="card">
+<rect x="1" y="1" width="438" height="258" rx="14" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="5" height="258" fill="url(#g)" clip-path="url(#c)"/>
+<rect x="24" y="20" width="222" height="22" rx="11" fill="#f0883e" fill-opacity=".14" stroke="#f0883e" stroke-opacity=".5"/>
+<circle cx="37" cy="31" r="3.5" fill="#f0883e" class="live"/>
+<text x="47" y="35" class="st">IN PROGRESS · CVBL IIIT-A</text>
+<text x="24" y="68" class="t">Face Restoration for CCTV Detection</text>
+<text x="24" y="87" class="s">Winter research internship · IIIT Allahabad</text>
+<text x="24" y="116" class="b">Does GFPGAN / CodeFormer help detectors on</text><text x="24" y="137" class="b">degraded CCTV frames, or invent fake faces?</text>
+<text x="24" y="180" class="m">4 × 2 × 3</text>
+<text x="24" y="199" class="ml">pipelines × detectors × datasets</text>
+<rect x="24" y="216" width="88" height="24" rx="12" fill="#1f2a3a"/><text x="68" y="232.5" class="chip" text-anchor="middle">RetinaFace</text><rect x="120.0" y="216" width="51" height="24" rx="12" fill="#1f2a3a"/><text x="146" y="232.5" class="chip" text-anchor="middle">SCRFD</text><rect x="179.0" y="216" width="95" height="24" rx="12" fill="#1f2a3a"/><text x="227" y="232.5" class="chip" text-anchor="middle">Real-ESRGAN</text><rect x="282.4" y="216" width="88" height="24" rx="12" fill="#1f2a3a"/><text x="326" y="232.5" class="chip" text-anchor="middle">WIDER FACE</text>
+<text x="418" y="36" class="s" text-anchor="end">view repo ↗</text>
+</g>
+</svg>

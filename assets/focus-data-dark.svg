@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="140" viewBox="0 0 290 140" role="img" aria-label="Applied ML &amp; Data">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7"/></linearGradient></defs>
+<style>
+ .t{font:700 18px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#e6edf3} .b{font:400 14px 'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif;fill:#8b949e}
+ .ic{fill:none;stroke:url(#g);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+ .card{animation:in .8s ease-out both} @keyframes in{from{opacity:0}to{opacity:1}}
+</style>
+<clipPath id="c"><rect x="1" y="1" width="288" height="138" rx="14"/></clipPath>
+<g class="card">
+<rect x="1" y="1" width="288" height="138" rx="14" fill="#161b22" stroke="#30363d"/>
+<rect x="1" y="1" width="288" height="4" fill="url(#g)" clip-path="url(#c)"/>
+<g transform="translate(20,20) scale(0.95)" class="ic"><ellipse cx="24" cy="11" rx="14" ry="5"/><path d="M10 11v26c0 2.8 6.3 5 14 5s14-2.2 14-5V11"/><path d="M10 20c0 2.8 6.3 5 14 5s14-2.2 14-5M10 29c0 2.8 6.3 5 14 5s14-2.2 14-5"/></g>
+<text x="78" y="52" class="t">Applied ML &amp; Data</text>
+<text x="22" y="100" class="b">From raw data to models</text><text x="22" y="121" class="b">and interactive dashboards</text>
+</g>
+</svg>
