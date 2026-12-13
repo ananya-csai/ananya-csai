@@ -127,6 +127,9 @@ open_to:
 
 <sub>Happy to talk about vision, forensics, evaluation design or anything in these repos.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460%2C50:1a1a2e%2C100:0d1117&height=100&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ddf4ff,50:dbe4ff,100:f3e8ff&height=100&section=footer" width="100%" alt="">
+</picture>
 
 </div>
