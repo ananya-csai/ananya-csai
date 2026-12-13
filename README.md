@@ -1,26 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:0f3460&height=190&section=header&text=Ananya%20Shukla&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=60&descColor=8b949e&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4b3f8f,100:70a5fd&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=e0def4&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Research+intern+at+CVBL%2C+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=BF91F3&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Research+intern+at+CVBL%2C+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shukla--ananya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shukla-ananya/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--9412--5580-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-9412-5580)
-[![Email](https://img.shields.io/badge/Email-ananyashukla.0777-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ananyashukla.0777@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=ananya-csai&style=flat-square&color=58a6ff&label=profile+views)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shukla--ananya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shukla-ananya/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--9412--5580-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-9412-5580)
+[![Email](https://img.shields.io/badge/Email-say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ananyashukla.0777@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=ananya-csai&style=for-the-badge&color=bf91f3&label=profile+views" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-### About me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="wave" /> Hi, I'm Ananya
 
-Hi, I'm Ananya 👋 I'm in my third year of B.Tech CSE at Manipal University Jaipur. Most of what I work on is computer vision and document forensics, with some applied ML on the side. I care a lot about how a model is tested, not just how well it scores, so my projects usually come with baselines, controls and a fixed test plan. After my degree I want to do a master's or PhD in AI.
+<table>
+<tr>
+<td width="72%" valign="top">
+
+I'm in my third year of B.Tech CSE at Manipal University Jaipur. Most of what I work on is computer vision and document forensics, with some applied ML on the side. I care a lot about how a model is tested, not just how well it scores, so my projects usually come with baselines, controls and a fixed test plan. After my degree I want to do a master's or PhD in AI.
 
 ```yaml
-now:       winter research internship, Computer Vision & Biometrics Lab (CVBL), IIIT Allahabad
+now:       winter research internship @ CVBL, IIIT Allahabad
 studying:  B.Tech CSE, Manipal University Jaipur (2024–2028)
 interests: computer vision · document forensics · ML evaluation
 open_to:   research collaborations, internships, paper discussions
@@ -31,9 +35,16 @@ open_to:   research collaborations, internships, paper discussions
 - 🔬 Setting up the first baselines for my face restoration study at CVBL
 - 📝 Getting the Aadhaar/PAN forgery paper ready for journal submission
 
----
+</td>
+<td width="28%" align="center" valign="middle">
 
-### Research
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="170" alt="technologist" />
+
+</td>
+</tr>
+</table>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="30" alt="microscope" /> Research
 
 <table>
 <tr>
@@ -42,7 +53,7 @@ open_to:   research collaborations, internships, paper discussions
 **[Structure-Aware Forgery Detection for Aadhaar & PAN](https://github.com/ananya-csai/aadhaar-pan-structure-aware)**
 <br/><sub>with S. Phulwaria (equal contribution) & D. K. Saini · MUJ</sub>
 
-![status](https://img.shields.io/badge/status-journal%20submission-58a6ff?style=flat-square)
+![status](https://img.shields.io/badge/status-journal%20submission-bf91f3?style=flat-square)
 
 Can simple document rules (Aadhaar's Verhoeff checksum, PAN format rules) make a visual forgery detector better? With real OCR, adding them raises recall on forged documents from **13.4% → 36.1%** at a 5% false-positive budget. A separate test shows that passing the checksum does **not** prove a document is genuine.
 
@@ -70,7 +81,7 @@ Does restoring faces (GFPGAN, CodeFormer, DifFace) actually help a detector find
 **[Network Congestion Prediction for QoS](https://github.com/ananya-csai/congestion-prediction-qos)**
 <br/><sub>with Dr. Praneet Saurabh · MUJ</sub>
 
-![status](https://img.shields.io/badge/type-lab%20paper-8b949e?style=flat-square)
+![status](https://img.shields.io/badge/type-lab%20paper-70a5fd?style=flat-square)
 
 A Random Forest predicts which links will be congested in the next time window, using real Abilene and GÉANT traffic data (~59k traffic matrices). Those predictions then guide how traffic gets rerouted. I compare it against static, reactive and oracle routing, with ablations and Wilcoxon tests.
 
@@ -82,7 +93,7 @@ A Random Forest predicts which links will be congested in the next time window, 
 **[Game Theory of Online Ad Competition](https://github.com/ananya-csai/game-theoretic-simulations)**
 <br/><sub>Course project · team of 5</sub>
 
-![status](https://img.shields.io/badge/type-course%20project-8b949e?style=flat-square)
+![status](https://img.shields.io/badge/type-course%20project-38bdae?style=flat-square)
 
 Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dilemma, Tullock contests, GSP/VCG, real-time bidding). Each model is solved exactly, checked by simulation and compared with published theory. Comes with an interactive dashboard.
 
@@ -94,7 +105,7 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 </table>
 
 <details>
-<summary><b>Earlier projects</b></summary>
+<summary><b>📂 Earlier projects</b></summary>
 <br/>
 
 - **[Mental health prediction from text](https://github.com/ananya-csai/mental-health-prediction-nlp)**: spots signs of depression in social media posts using TF-IDF, Logistic Regression and Random Forest, with a Streamlit app.
@@ -102,43 +113,33 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 
 </details>
 
----
-
-### Toolkit
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" alt="tools" /> Toolkit
 
 <div align="center">
 
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,cpp,mysql,latex,pytorch,sklearn&theme=dark" alt="Python, C++, SQL, LaTeX, PyTorch, scikit-learn" />
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,md&theme=dark" alt="Git, GitHub, Linux, VS Code, Markdown" />
 
-**ML & data**<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+<br/><br/>
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NetworkX](https://img.shields.io/badge/NetworkX-2C5BB4?style=flat-square&logo=python&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Tools**<br/>
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 </div>
 
----
-
-### GitHub at a glance
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="chart" /> GitHub at a glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&count_private=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&card_width=360" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&theme=github_dark&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&langs_count=6&card_width=320" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&count_private=true&card_width=360&border_radius=12" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=320&border_radius=12" height="165" alt="Top languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&theme=tokyonight&hide_border=true&border_radius=12" width="62%" alt="Contribution streak" />
 </div>
 
 <br/>
@@ -150,12 +151,21 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
   </picture>
 </div>
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="30" alt="star" /> A line I like
+
+<div align="center">
+
+> *"Character is destiny."* · Heraclitus
+
+</div>
+
 <div align="center">
 
 <br/>
 
-<sub>Happy to talk about vision, forensics, evaluation design or anything in these repos. Just email me.</sub>
+Thanks for stopping by! Happy to talk about vision, forensics or anything in these repos, just email me
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Purple%20Heart.png" width="22" alt="purple heart" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,55:4b3f8f,100:1a1b27&height=110&section=footer" width="100%"/>
 
 </div>
