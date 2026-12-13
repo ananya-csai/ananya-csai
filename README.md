@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1e2e,45:1d4e6e,100:5d9cc4&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=f0f6fb&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=c7dcea&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1e2e,45:1d4e6e,100:5d9cc4&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=f0f6fb&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=c7dcea&animation=fadeIn" width="100%" alt="Ananya Shukla · AI / ML Research · Computer Vision · Document Forensics"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=9CC9E3&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=9CC9E3&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=1D4E6E&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="CSE student at Manipal University Jaipur · Winter Research Intern @ IIIT Allahabad · Working on computer vision &amp; document forensics" />
+</picture>
 
 <br/>
 
@@ -17,9 +20,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="wave" /> Hi, I'm Ananya
 
-<table>
-<tr>
-<td width="72%" valign="top">
+<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spouting%20Whale.png" width="135" alt="spouting whale" />
 
 I'm in my third year of B.Tech CSE at Manipal University Jaipur. Most of what I work on is computer vision and document forensics, with some applied ML on the side. I care a lot about how a model is tested, not just how well it scores, so my projects usually come with baselines, controls and a fixed test plan. After my degree I want to do a master's or PhD in AI.
 
@@ -35,18 +36,6 @@ open_to:   research collaborations, internships, paper discussions
 - 🔬 Setting up the first baselines for my face restoration study at IIIT Allahabad
 - 📝 Getting the Aadhaar/PAN forgery paper ready for journal submission
 
-</td>
-<td width="28%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spouting%20Whale.png" width="150" alt="spouting whale" />
-<br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Tropical%20Fish.png" width="38" alt="fish" />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Dolphin.png" width="38" alt="dolphin" />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Otter.png" width="38" alt="otter" />
-
-</td>
-</tr>
-</table>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="30" alt="microscope" /> Research
 
@@ -59,7 +48,7 @@ open_to:   research collaborations, internships, paper discussions
 
 ![status](https://img.shields.io/badge/status-journal%20submission-3d7ea6?style=flat-square)
 
-Can simple document rules (Aadhaar's Verhoeff checksum, PAN format rules) make a visual forgery detector better? With real OCR, adding them raises recall on forged documents from **13.4% → 36.1%** at a 5% false-positive budget. A separate test shows that passing the checksum does **not** prove a document is genuine.
+Can simple document rules (Aadhaar's Verhoeff checksum, PAN format rules) make a visual forgery detector better? With real OCR, the best setup raises recall on forged documents from **13.4% → 36.1%** at a 5% false-positive budget, and the gain held up on a fresh held-out set. A separate test shows that passing the checksum does **not** prove a document is genuine.
 
 <sub>PyTorch · ResNet-50 · OCR · 10,800-image synthetic dataset</sub><br/>
 <sub>📄 [paper](https://github.com/ananya-csai/aadhaar-pan-structure-aware/tree/main/paper) · 🖼️ [dataset samples](https://github.com/ananya-csai/aadhaar-pan-structure-aware/blob/main/docs/SAMPLES.md)</sub>
@@ -139,8 +128,14 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="chart" /> GitHub at a glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&bg_color=0f1e2e&title_color=9cc9e3&text_color=dbe7f0&hide_border=true&langs_count=6&card_width=320&border_radius=12" height="165" alt="Top languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&background=0F1E2E&stroke=1D4E6E&ring=3D7EA6&fire=9CC9E3&currStreakNum=F0F6FB&sideNums=9CC9E3&currStreakLabel=9CC9E3&sideLabels=DBE7F0&dates=7A93AC&hide_border=true&border_radius=12" height="165" alt="Contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&hide_border=true&langs_count=6&card_width=320&border_radius=12&bg_color=0f1e2e&title_color=9cc9e3&text_color=dbe7f0">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&hide_border=true&langs_count=6&card_width=320&border_radius=12&bg_color=f4f8fb&title_color=1d4e6e&text_color=24384a" height="165" alt="Top languages" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&hide_border=true&border_radius=12&background=0F1E2E&stroke=1D4E6E&ring=3D7EA6&fire=9CC9E3&currStreakNum=F0F6FB&sideNums=9CC9E3&currStreakLabel=9CC9E3&sideLabels=DBE7F0&dates=7A93AC">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&hide_border=true&border_radius=12&background=F4F8FB&stroke=9CC9E3&ring=3D7EA6&fire=1D4E6E&currStreakNum=0F1E2E&sideNums=1D4E6E&currStreakLabel=1D4E6E&sideLabels=24384A&dates=5D7FA3" height="165" alt="Contribution streak" />
+  </picture>
 </div>
 
 <br/>
@@ -167,6 +162,10 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 Thanks for stopping by! Happy to talk about vision, forensics or anything in these repos, just email me
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Light%20Blue%20Heart.png" width="22" alt="light blue heart" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5d9cc4,55:1d4e6e,100:0f1e2e&height=110&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Tropical%20Fish.png" width="34" alt="fish" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Dolphin.png" width="34" alt="dolphin" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Otter.png" width="34" alt="otter" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5d9cc4,55:1d4e6e,100:0f1e2e&height=110&section=footer" width="100%" alt=""/>
 
 </div>
