@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4b3f8f,100:70a5fd&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=e0def4&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a33,50:1f6feb,100:79c0ff&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=dbeafe&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=BF91F3&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=79C0FF&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shukla--ananya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shukla-ananya/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--9412--5580-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-9412-5580)
-[![Email](https://img.shields.io/badge/Email-say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ananyashukla.0777@gmail.com)
-<img src="https://komarev.com/ghpvc/?username=ananya-csai&style=for-the-badge&color=bf91f3&label=profile+views" alt="Profile views" />
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--9412--5580-1F6FEB?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-9412-5580)
+[![Email](https://img.shields.io/badge/Email-say%20hi-388BFD?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ananyashukla.0777@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=ananya-csai&style=for-the-badge&color=58a6ff&label=profile+views" alt="Profile views" />
 
 </div>
 
@@ -38,7 +38,7 @@ open_to:   research collaborations, internships, paper discussions
 </td>
 <td width="28%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="170" alt="robot" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spouting%20Whale.png" width="175" alt="spouting whale" />
 
 </td>
 </tr>
@@ -53,7 +53,7 @@ open_to:   research collaborations, internships, paper discussions
 **[Structure-Aware Forgery Detection for Aadhaar & PAN](https://github.com/ananya-csai/aadhaar-pan-structure-aware)**
 <br/><sub>with S. Phulwaria (equal contribution) & D. K. Saini · MUJ</sub>
 
-![status](https://img.shields.io/badge/status-journal%20submission-bf91f3?style=flat-square)
+![status](https://img.shields.io/badge/status-journal%20submission-1f6feb?style=flat-square)
 
 Can simple document rules (Aadhaar's Verhoeff checksum, PAN format rules) make a visual forgery detector better? With real OCR, adding them raises recall on forged documents from **13.4% → 36.1%** at a 5% false-positive budget. A separate test shows that passing the checksum does **not** prove a document is genuine.
 
@@ -66,7 +66,7 @@ Can simple document rules (Aadhaar's Verhoeff checksum, PAN format rules) make a
 **[Face Restoration for CCTV Face Detection](https://github.com/ananya-csai/face-restoration-cctv-detection)**
 <br/><sub>Winter Research Intern @ IIIT Allahabad</sub>
 
-![status](https://img.shields.io/badge/status-in%20progress-f0883e?style=flat-square)
+![status](https://img.shields.io/badge/status-in%20progress-388bfd?style=flat-square)
 
 Does restoring faces (GFPGAN, CodeFormer, DifFace) actually help a detector find faces in blurry CCTV-style footage, or does it just make the image bigger and invent fake faces? I compare against plain bicubic upscaling, audit false detections, and break results down by face size and type of damage.
 
@@ -81,7 +81,7 @@ Does restoring faces (GFPGAN, CodeFormer, DifFace) actually help a detector find
 **[Network Congestion Prediction for QoS](https://github.com/ananya-csai/congestion-prediction-qos)**
 <br/><sub>with Dr. Praneet Saurabh · MUJ</sub>
 
-![status](https://img.shields.io/badge/type-lab%20paper-70a5fd?style=flat-square)
+![status](https://img.shields.io/badge/type-lab%20paper-58a6ff?style=flat-square)
 
 A Random Forest predicts which links will be congested in the next time window, using real Abilene and GÉANT traffic data (~59k traffic matrices). Those predictions then guide how traffic gets rerouted. I compare it against static, reactive and oracle routing, with ablations and Wilcoxon tests.
 
@@ -93,7 +93,7 @@ A Random Forest predicts which links will be congested in the next time window, 
 **[Game Theory of Online Ad Competition](https://github.com/ananya-csai/game-theoretic-simulations)**
 <br/><sub>Course project · team of 5</sub>
 
-![status](https://img.shields.io/badge/type-course%20project-38bdae?style=flat-square)
+![status](https://img.shields.io/badge/type-course%20project-79c0ff?style=flat-square)
 
 Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dilemma, Tullock contests, GSP/VCG, real-time bidding). Each model is solved exactly, checked by simulation and compared with published theory. Comes with an interactive dashboard.
 
@@ -122,21 +122,21 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,md&theme=dark" alt="Git, GitHub, Linux, VS Code, Markdown" />
 
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX-2C5BB4?style=flat-square&logo=python&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-1F6FEB?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-1F6FEB?style=flat-square&logo=pandas&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-1F6FEB?style=flat-square&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1F6FEB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-1F6FEB?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-1F6FEB?style=flat-square&logo=jupyter&logoColor=white)
+![Colab](https://img.shields.io/badge/Colab-1F6FEB?style=flat-square&logo=googlecolab&logoColor=white)
 
 </div>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="chart" /> GitHub at a glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=320&border_radius=12" height="165" alt="Top languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&theme=tokyonight&hide_border=true&border_radius=12" height="165" alt="Contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&bg_color=0b1a33&title_color=58a6ff&text_color=c9d1d9&hide_border=true&langs_count=6&card_width=320&border_radius=12" height="165" alt="Top languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&background=0B1A33&stroke=1F6FEB&ring=58A6FF&fire=79C0FF&currStreakNum=FFFFFF&sideNums=58A6FF&currStreakLabel=79C0FF&sideLabels=C9D1D9&dates=8B949E&hide_border=true&border_radius=12" height="165" alt="Contribution streak" />
 </div>
 
 <br/>
@@ -161,8 +161,8 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 <br/>
 
 Thanks for stopping by! Happy to talk about vision, forensics or anything in these repos, just email me
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Purple%20Heart.png" width="22" alt="purple heart" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Blue%20Heart.png" width="22" alt="blue heart" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,55:4b3f8f,100:1a1b27&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79c0ff,50:1f6feb,100:0b1a33&height=110&section=footer" width="100%"/>
 
 </div>
