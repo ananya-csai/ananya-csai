@@ -107,8 +107,8 @@ open_to:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&hide_rank=true&hide=stars%2Cissues%2Ccontribs&show=prs_merged%2Cprs_merged_percentage&include_all_commits=true&count_private=true&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9&card_width=380">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&hide_rank=true&hide=stars,issues,contribs&show=prs_merged,prs_merged_percentage&include_all_commits=true&count_private=true&hide_border=true&bg_color=f6f8fa&title_color=0969da&icon_color=8250df&text_color=1f2328&card_width=380" alt="GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&hide_rank=true&hide=stars%2Cissues%2Ccontribs&include_all_commits=true&count_private=true&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9&card_width=380">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&count_private=true&hide_border=true&bg_color=f6f8fa&title_color=0969da&icon_color=8250df&text_color=1f2328&card_width=380" alt="GitHub stats">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&langs_count=6&hide_border=true&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9&card_width=340">
