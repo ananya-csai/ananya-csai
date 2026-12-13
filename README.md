@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,45:4b3f8f,100:70a5fd&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=e0def4&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=BF91F3&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Research+intern+at+CVBL%2C+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=BF91F3&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics" alt="Typing intro" />
 
 <br/>
 
@@ -24,7 +24,7 @@
 I'm in my third year of B.Tech CSE at Manipal University Jaipur. Most of what I work on is computer vision and document forensics, with some applied ML on the side. I care a lot about how a model is tested, not just how well it scores, so my projects usually come with baselines, controls and a fixed test plan. After my degree I want to do a master's or PhD in AI.
 
 ```yaml
-now:       winter research internship @ CVBL, IIIT Allahabad
+now:       Winter Research Intern @ IIIT Allahabad
 studying:  B.Tech CSE, Manipal University Jaipur (2024–2028)
 interests: computer vision · document forensics · ML evaluation
 open_to:   research collaborations, internships, paper discussions
@@ -32,13 +32,13 @@ open_to:   research collaborations, internships, paper discussions
 
 **What I'm doing right now**
 
-- 🔬 Setting up the first baselines for my face restoration study at CVBL
+- 🔬 Setting up the first baselines for my face restoration study at IIIT Allahabad
 - 📝 Getting the Aadhaar/PAN forgery paper ready for journal submission
 
 </td>
 <td width="28%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="170" alt="technologist" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="170" alt="robot" />
 
 </td>
 </tr>
@@ -64,7 +64,7 @@ Can simple document rules (Aadhaar's Verhoeff checksum, PAN format rules) make a
 <td width="50%" valign="top">
 
 **[Face Restoration for CCTV Face Detection](https://github.com/ananya-csai/face-restoration-cctv-detection)**
-<br/><sub>Research internship · CVBL, IIIT Allahabad</sub>
+<br/><sub>Winter Research Intern @ IIIT Allahabad</sub>
 
 ![status](https://img.shields.io/badge/status-in%20progress-f0883e?style=flat-square)
 
@@ -152,7 +152,7 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 
 <div align="center">
 
-> *"Character is destiny."* · Heraclitus
+*"Character is destiny."*<br/><sub>— Heraclitus</sub>
 
 </div>
 
