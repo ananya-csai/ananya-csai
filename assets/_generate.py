@@ -122,12 +122,12 @@ FOCUS = [
 
 def focus_tile(theme, key, title, lines):
     t = THEMES[theme]
-    W, H = 290, 140
-    body = "".join(f'<text x="22" y="{100 + i * 21}" class="b">{esc(l)}</text>' for i, l in enumerate(lines))
+    W, H = 290, 158
+    body = "".join(f'<text x="22" y="{114 + i * 21}" class="b">{esc(l)}</text>' for i, l in enumerate(lines))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(title)}">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t['accent']}"/><stop offset="1" stop-color="{t['accent2']}"/></linearGradient></defs>
 <style>
- .t{{font:700 18px {SANS};fill:{t['text']}}} .b{{font:400 14px {SANS};fill:{t['muted']}}}
+ .t{{font:700 20px {SANS};fill:{t['text']}}} .b{{font:400 15.5px {SANS};fill:{t['muted']}}}
  .ic{{fill:none;stroke:url(#g);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}}
  .card{{animation:in .8s ease-out both}} @keyframes in{{from{{opacity:0}}to{{opacity:1}}}}
 </style>
@@ -135,8 +135,8 @@ def focus_tile(theme, key, title, lines):
 <g class="card">
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="{t['card']}" stroke="{t['border']}"/>
 <rect x="1" y="1" width="{W-2}" height="4" fill="url(#g)" clip-path="url(#c)"/>
-<g transform="translate(20,20) scale(0.95)" class="ic">{ICONS[key]}</g>
-<text x="78" y="52" class="t">{esc(title)}</text>
+<g transform="translate(18,16) scale(0.85)" class="ic">{ICONS[key]}</g>
+<text x="22" y="84" class="t">{esc(title)}</text>
 {body}
 </g>
 </svg>'''
