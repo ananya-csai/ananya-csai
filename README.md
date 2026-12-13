@@ -121,7 +121,6 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 <br/>
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,md&theme=dark" alt="Git, GitHub, Linux, VS Code, Markdown" />
 
-<br/><br/>
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -136,10 +135,8 @@ Five models of how firms compete with ad budgets and ad auctions (Prisoner's Dil
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="chart" /> GitHub at a glance
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ananya-csai&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&count_private=true&card_width=360&border_radius=12" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-csai&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=320&border_radius=12" height="165" alt="Top languages" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&theme=tokyonight&hide_border=true&border_radius=12" width="62%" alt="Contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananya-csai&theme=tokyonight&hide_border=true&border_radius=12" height="165" alt="Contribution streak" />
 </div>
 
 <br/>
