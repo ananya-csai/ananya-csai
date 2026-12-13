@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:264653,50:2a9d8f,100:e9c46a&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=f1faee&animation=fadeIn" width="100%" alt="Ananya Shukla · AI / ML Research · Computer Vision · Document Forensics"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:264653,55:2a9d8f,82:e9c46a,100:f4a261&height=200&section=header&text=Ananya%20Shukla&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Research%20%C2%B7%20Computer%20Vision%20%C2%B7%20Document%20Forensics&descSize=17&descAlignY=58&descColor=f1faee&animation=fadeIn" width="100%" alt="Ananya Shukla · AI / ML Research · Computer Vision · Document Forensics"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1500&color=F4A261&center=true&vCenter=true&width=640&lines=CSE+student+at+Manipal+University+Jaipur;Winter+Research+Intern+%40+IIIT+Allahabad;Working+on+computer+vision+%26+document+forensics">
@@ -166,6 +166,6 @@ Thanks for stopping by! Happy to talk about vision, forensics or anything in the
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Dolphin.png" width="34" alt="dolphin" />
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Otter.png" width="34" alt="otter" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f4a261,35:e9c46a,70:2a9d8f,100:264653&height=110&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f4a261,18:e9c46a,45:2a9d8f,100:264653&height=110&section=footer" width="100%" alt=""/>
 
 </div>
